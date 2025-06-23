@@ -9,7 +9,7 @@ This is a simple command-line application designed to help users track the care 
 1.  **Clone the repository (or download the project files):**
 
     ```bash
-    git clone <repository_url> # If applicable
+    git clone https://github.com/Khairallaa/plant-care-tracker
     cd oop_project
     ```
 
